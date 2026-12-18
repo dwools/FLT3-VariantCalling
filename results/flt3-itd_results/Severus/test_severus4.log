@@ -1,0 +1,37 @@
+[2026-11-04 02:30:55] INFO: Starting Severus 1.7
+[2026-11-04 02:30:56] INFO: Parsing reads from input.bam
+[2026-11-04 02:31:21] INFO: 	Total read length: 1539104839
+[2026-11-04 02:31:21] INFO: 	Total aligned length: 1074310328 (0.70)
+[2026-11-04 02:31:21] INFO: 	Read N50 / N90: 6836 / 769
+[2026-11-04 02:31:21] INFO: 	Alignments N50 / N90: 5938 / 620
+[2026-11-04 02:31:21] INFO: 	Read error rate (Q25 / Q50 / Q75): 0.0200 / 0.0380 / 0.0750
+[2026-11-04 02:31:21] INFO: 	Read mismatch rate (Q25 / Q50 / Q75): 0.0080 / 0.0160 / 0.0310
+[2026-11-04 02:31:22] INFO: Computing read quality
+[2026-11-04 02:31:23] INFO: Annotating reads
+[2026-11-04 02:31:25] INFO: Computing coverage histogram
+[2026-11-04 02:31:25] INFO: 	Median coverage by PASS reads for input.bam (H1 / H2 / H0): 0.0 / 0.0 / 0.0
+[2026-11-04 02:31:25] INFO: Extracting split alignments
+[2026-11-04 02:31:25] INFO: Extracting clipped reads
+[2026-11-04 02:31:26] INFO: Starting breakpoint detection
+[2026-11-04 02:31:27] INFO: Clustering unmapped insertions
+/opt/conda/envs/sv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/opt/conda/envs/sv/lib/python3.10/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+[2026-11-04 02:31:29] INFO: Starting compute_bp_coverage
+[2026-11-04 02:31:34] INFO: Filtering breakpoints
+[2026-11-04 02:31:38] INFO: Writing breakpoints
+[2026-11-04 02:31:38] INFO: Preparing outputs for all_SVs
+[2026-11-04 02:31:38] INFO: 	Computing segment coverage
+[W::bcf_hdr_check_sanity] AD should be declared as Number=R
+[W::bcf_hdr_check_sanity] GQ should be declared as Type=Integer
+[2026-11-04 02:31:38] INFO: 	Total phased length: 0
+[2026-11-04 02:31:38] INFO: 	Phase blocks N50: 0
+[2026-11-04 02:31:38] INFO: 	Preparing graph
+[2026-11-04 02:31:38] INFO: 	Writing vcf
+[2026-11-04 02:31:38] INFO: Preparing outputs for somatic_SVs
+[2026-11-04 02:31:38] INFO: 	Computing segment coverage
+[2026-11-04 02:31:38] INFO: 	Total phased length: 0
+[2026-11-04 02:31:38] INFO: 	Phase blocks N50: 0
+[2026-11-04 02:31:38] INFO: 	Preparing graph
+[2026-11-04 02:31:38] INFO: 	Writing vcf

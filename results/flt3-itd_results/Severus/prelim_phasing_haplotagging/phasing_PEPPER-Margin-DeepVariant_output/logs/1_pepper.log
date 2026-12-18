@@ -1,0 +1,148 @@
+[10-31-2026 01:45:36] INFO: ONT VARIANT CALLING MODE SELECTED.
+[10-31-2026 01:45:36] INFO: MODE: PEPPER
+[10-31-2026 01:45:36] INFO: THRESHOLDS ARE SET TO: 
+[10-31-2026 01:45:36] INFO: MIN MAPQ:				1
+[10-31-2026 01:45:36] INFO: MIN SNP BASEQ:			1
+[10-31-2026 01:45:36] INFO: MIN INDEL BASEQ:			1
+[10-31-2026 01:45:36] INFO: MIN SNP FREQUENCY:			0.1
+[10-31-2026 01:45:36] INFO: MIN INSERT FREQUENCY:		0.1
+[10-31-2026 01:45:36] INFO: MIN DELETE FREQUENCY:		0.1
+[10-31-2026 01:45:36] INFO: MIN COVERAGE THRESHOLD:		3
+[10-31-2026 01:45:36] INFO: MIN CANDIDATE SUPPORT:		2
+[10-31-2026 01:45:36] INFO: MIN SNP CANDIDATE FREQUENCY:	0.1
+[10-31-2026 01:45:36] INFO: MIN INDEL CANDIDATE FREQUENCY:	0.1
+[10-31-2026 01:45:36] INFO: SKIP INDEL CANDIDATES:		False
+[10-31-2026 01:45:36] INFO: MAX ALLOWED CANDIDATE IN ONE SITE:	4
+[10-31-2026 01:45:36] INFO: MIN SNP PREDICTIVE VALUE:		1e-05
+[10-31-2026 01:45:36] INFO: MIN INSERT PREDICTIVE VALUE:	0.001
+[10-31-2026 01:45:36] INFO: MIN DELETE PREDICTIVE VALUE:	0.001
+[10-31-2026 01:45:36] INFO: SNP QV CUTOFF FOR RE-GENOTYPING:	15
+[10-31-2026 01:45:36] INFO: INDEL QV CUTOFF FOR RE-GENOTYPING:	30
+[10-31-2026 01:45:36] INFO: REPORT ALL SNPs ABOVE THRESHOLD:	0
+[10-31-2026 01:45:36] INFO: REPORT ALL INDELs ABOVE THRESHOLD:	0
+[10-31-2026 01:45:36] INFO: LOW COMPLEXITY REGION SETUP:
+[10-31-2026 01:45:36] INFO: MIN SNP PREDICTIVE VALUE:		1e-06
+[10-31-2026 01:45:36] INFO: MIN INSERT PREDICTIVE VALUE:	0.001
+[10-31-2026 01:45:36] INFO: MIN DELETE PREDICTIVE VALUE:	0.001
+[10-31-2026 01:45:36] INFO: SNP QV CUTOFF FOR RE-GENOTYPING:	20
+[10-31-2026 01:45:36] INFO: INDEL QV CUTOFF FOR RE-GENOTYPING:	35
+[10-31-2026 01:45:36] INFO: CALL VARIANT MODULE SELECTED
+[10-31-2026 01:45:36] INFO: RUN-ID: 10312026_014536
+[10-31-2026 01:45:36] INFO: IMAGE OUTPUT: /output/pepper/images_10312026_014536/
+[10-31-2026 01:45:36] INFO: STEP 1/3 GENERATING IMAGES:
+[10-31-2026 01:45:36] INFO: TOTAL CONTIGS: 1 TOTAL INTERVALS: 1 TOTAL BASES: 97318
+[10-31-2026 01:45:36] INFO: STARTING PROCESS: 0 FOR 1 INTERVALS
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+[10-31-2026 01:46:05] INFO: THREAD 0 FINISHED SUCCESSFULLY.
+[10-31-2026 01:46:05] INFO: FINISHED IMAGE GENERATION
+[10-31-2026 01:46:05] INFO: TOTAL ELAPSED TIME FOR GENERATING IMAGES: 0 Min 29 Sec
+[10-31-2026 01:46:05] INFO: STEP 2/3 RUNNING INFERENCE
+[10-31-2026 01:46:05] INFO: OUTPUT: /output/pepper/predictions_10312026_014536/
+[10-31-2026 01:46:05] INFO: DISTRIBUTED CPU SETUP.
+[10-31-2026 01:46:05] INFO: TOTAL CALLERS: 8
+[10-31-2026 01:46:05] INFO: THREADS PER CALLER: 1
+[10-31-2026 01:46:06] INFO: MODEL LOADING TO ONNX
+[10-31-2026 01:46:06] INFO: SAVING MODEL TO ONNX
+/usr/local/lib/python3.8/dist-packages/torch/onnx/symbolic_opset9.py:2119: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with LSTM can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. 
+  warnings.warn("Exporting a model to ONNX with a batch_size other than 1, " +
+[10-31-2026 01:46:08] INFO: SETTING THREADS TO: 1.
+[10-31-2026 01:46:08] INFO: STARTING INFERENCE.
+[10-31-2026 01:46:08] INFO: TOTAL SUMMARIES: 0.
+[10-31-2026 01:46:09] INFO: THREAD 0 FINISHED SUCCESSFULLY.
+[10-31-2026 01:46:12] INFO: FINISHED PREDICTION
+[10-31-2026 01:46:12] INFO: ELAPSED TIME: 0 Min 3 Sec
+[10-31-2026 01:46:12] INFO: PREDICTION FINISHED SUCCESSFULLY. 
+[10-31-2026 01:46:12] INFO: TOTAL ELAPSED TIME FOR INFERENCE: 0 Min 6 Sec
+[10-31-2026 01:46:12] INFO: STEP 3/3 FINDING CANDIDATES
+[10-31-2026 01:46:12] INFO: OUTPUT: /output/pepper/
+[10-31-2026 01:46:12] INFO: STARTING CANDIDATE FINDING.
+[10-31-2026 01:46:12] INFO: FINISHED PROCESSING, TOTAL CANDIDATES FOUND: 13
+[10-31-2026 01:46:12] INFO: FINISHED PROCESSING, TOTAL VARIANTS IN PEPPER: 1
+[10-31-2026 01:46:12] INFO: FINISHED PROCESSING, TOTAL VARIANTS SELECTED FOR RE-GENOTYPING: 12
+[10-31-2026 01:46:12] INFO: FINISHED PROCESSING, TOTAL SNP VARIANTS SELECTED FOR RE-GENOTYPING: 12
+[10-31-2026 01:46:12] INFO: FINISHED PROCESSING, TOTAL INDEL VARIANTS SELECTED FOR RE-GENOTYPING: 0
+[10-31-2026 01:46:12] INFO: TOTAL TIME SPENT ON CANDIDATE FINDING: 0 Min 0 Sec
+[10-31-2026 01:46:12] INFO: TOTAL ELAPSED TIME FOR FINDING CANDIDATES: 0 Min 36 Sec

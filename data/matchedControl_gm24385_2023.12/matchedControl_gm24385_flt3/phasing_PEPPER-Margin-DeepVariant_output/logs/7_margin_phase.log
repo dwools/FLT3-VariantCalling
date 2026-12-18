@@ -1,0 +1,16 @@
+Running OpenMP with 8 threads.
+> Parsing model parameters from file: /opt/margin_dir/params/phase/allParams.phase_vcf.ont.json
+> Parsed 314 total VCF entries from /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.vcf.gz; kept 38 HETs, skipped 0 for region, 21 for not being PASS, 255 for being homozygous, 0 for being INDEL
+> Set up bam chunker in 0s with chunk size 100000 and overlap 10000 (for region=chr13:28003274-28100592), resulting in 1 total chunks
+> Ordering chunks by estimated depth
+> Setup complete, beginning run
+> Starting merge
+  Merging took 0s
+> Writing haplotagged BAM to /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.haplotagged.bam 
+  Separated reads with divisions: H1 58, H2 63, and H0 136
+> Wrote haplotagged BAM in 0s
+> Writing phased VCF to /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.phased.vcf, phaseset info to /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.phaseset.bed
+  Of 314 variants: wrote 314 with 38 phased; skipped 0 for region, 276 for not being analyzed, 0 for being homozygous, 0 for disagreement with margin
+  Identified 1 phase sets with lengths avg:93583, min:93583, max:93583, N50:93583
+> Wrote phased VCF in 0s
+> Finished phasing in 2s.

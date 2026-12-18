@@ -1,1 +1,6 @@
 input.bam-chr13.debreak.temp filter=lfs diff=lfs merge=lfs -text
+/data/matchedControl_gm24385_2023.12/matchedControl_gm24385_flt3/phasing_PEPPER-Margin-DeepVariant_output/intermediate_files/PEPPER_VARIANT_ONT_R10_Q20_V8.pkl filter=lfs diff=lfs merge=lfs -text
+/results/flt3-itd_results/Severus/prelim_phasing_haplotagging/haplotagging_WhatsHap_output/barcode01_haplotagged.bam filter=lfs diff=lfs merge=lfs -text
+/results/flt3-itd_results/Severus/prelim_phasing_haplotagging/test_HaplotagTumorBamWithControlPhasedVCF_output/Barcode01_haplotagged.bam filter=lfs diff=lfs merge=lfs -text
+/results/flt3-itd_results/Severus/prelim_phasing_haplotagging/phasing_PEPPER-Margin-DeepVariant_output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.haplotagged.bam filter=lfs diff=lfs merge=lfs -text
+/results/flt3-itd_results/Severus/prelim_phasing_haplotagging/phasing_PEPPER-Margin-DeepVariant_output/intermediate_files/PEPPER_VARIANT_ONT_R10_Q20_V8.pkl filter=lfs diff=lfs merge=lfs -text

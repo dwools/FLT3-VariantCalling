@@ -1,0 +1,39 @@
+[2026-11-02 20:49:54] INFO: Starting Severus 1.7
+[2026-11-02 20:49:56] INFO: Parsing reads from input.bam
+[2026-11-02 20:50:22] INFO: 	Total read length: 1539104839
+[2026-11-02 20:50:22] INFO: 	Total aligned length: 1074310328 (0.70)
+[2026-11-02 20:50:22] INFO: 	Read N50 / N90: 6836 / 769
+[2026-11-02 20:50:22] INFO: 	Alignments N50 / N90: 5938 / 620
+[2026-11-02 20:50:22] INFO: 	Read error rate (Q25 / Q50 / Q75): 0.0200 / 0.0380 / 0.0750
+[2026-11-02 20:50:22] INFO: 	Read mismatch rate (Q25 / Q50 / Q75): 0.0080 / 0.0160 / 0.0310
+[2026-11-02 20:50:23] INFO: Parsing reads from matched_control.bam
+[2026-11-02 20:50:23] INFO: 	Total read length: 10406170
+[2026-11-02 20:50:23] INFO: 	Total aligned length: 9878225 (0.95)
+[2026-11-02 20:50:23] INFO: 	Read N50 / N90: 138904 / 29771
+[2026-11-02 20:50:23] INFO: 	Alignments N50 / N90: 142312 / 33819
+[2026-11-02 20:50:23] INFO: 	Read error rate (Q25 / Q50 / Q75): 0.0050 / 0.0090 / 0.0180
+[2026-11-02 20:50:23] INFO: 	Read mismatch rate (Q25 / Q50 / Q75): 0.0010 / 0.0020 / 0.0040
+[2026-11-02 20:50:23] INFO: Computing read quality
+[2026-11-02 20:50:25] INFO: Annotating reads
+[2026-11-02 20:50:26] INFO: Computing coverage histogram
+[2026-11-02 20:50:27] INFO: 	Median coverage by PASS reads for input.bam (H1 / H2 / H0): 0.0 / 0.0 / 0.0
+[2026-11-02 20:50:28] INFO: 	Median coverage by PASS reads for matched_control.bam (H1 / H2 / H0): 0.0 / 0.0 / 0.0
+[2026-11-02 20:50:28] INFO: Extracting split alignments
+[2026-11-02 20:50:28] INFO: Extracting clipped reads
+[2026-11-02 20:50:28] INFO: Starting breakpoint detection
+[2026-11-02 20:50:28] INFO: Clustering unmapped insertions
+/opt/conda/envs/sv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/opt/conda/envs/sv/lib/python3.10/site-packages/numpy/_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+[2026-11-02 20:50:30] INFO: Starting compute_bp_coverage
+[2026-11-02 20:50:36] INFO: Filtering breakpoints
+[2026-11-02 20:50:36] INFO: Writing breakpoints
+[2026-11-02 20:50:36] INFO: Preparing outputs for all_SVs
+[2026-11-02 20:50:36] INFO: 	Computing segment coverage
+[2026-11-02 20:50:36] INFO: 	Preparing graph
+[2026-11-02 20:50:37] INFO: 	Writing vcf
+[2026-11-02 20:50:37] INFO: Preparing outputs for somatic_SVs
+[2026-11-02 20:50:37] INFO: 	Computing segment coverage
+[2026-11-02 20:50:37] INFO: 	Preparing graph
+[2026-11-02 20:50:37] INFO: 	Writing vcf

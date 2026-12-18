@@ -1,0 +1,12 @@
+Running OpenMP with 8 threads.
+> Parsing model parameters from file: /opt/margin_dir/params/phase/allParams.haplotag.ont-r94g507.snp.json
+> Parsed 13 total VCF entries from /output/intermediate_files/PEPPER_VARIANT_FULL.vcf.gz; kept 1 HETs, skipped 0 for region, 11 for not being PASS, 1 for being homozygous, 0 for being INDEL
+> Set up bam chunker in 1s with chunk size 100000 and overlap 10000 (for region=chr13:28003274-28100592), resulting in 1 total chunks
+> Ordering chunks by estimated depth
+> Setup complete, beginning run
+> Starting merge
+  Merging took 0s
+> Writing haplotagged BAM to /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam 
+  Separated reads with divisions: H1 0, H2 0, and H0 84025
+> Wrote haplotagged BAM in 16s
+> Finished phasing in 27s.

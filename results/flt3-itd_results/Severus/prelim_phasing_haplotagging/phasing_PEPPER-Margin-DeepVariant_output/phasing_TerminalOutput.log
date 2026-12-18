@@ -1,0 +1,710 @@
+[10-31-2026 01:45:19] INFO: VARIANT CALLING MODULE SELECTED
+[10-31-2026 01:45:19] INFO: [1/10] RUNNING THE FOLLOWING COMMAND
+-------
+mkdir -p /output; 
+mkdir -p /output/logs; 
+mkdir -p /output/intermediate_files; 
+cp /opt/pepper_models/PEPPER_VARIANT_ONT_R10_Q20_V8.pkl /output/intermediate_files
+-------
+[10-31-2026 01:45:20] INFO: [2/10] RUNNING THE FOLLOWING COMMAND
+-------
+time pepper_variant call_variant -b /input.bam -f /reference.fa -t 8 -m /output/intermediate_files/PEPPER_VARIANT_ONT_R10_Q20_V8.pkl -o /output/pepper/ --no_quantized  -r chr13:28003274-28100592 -s barcode01 --ont_r10_q20 2>&1 | tee /output/logs/1_pepper.log
+-------
+[10-31-2026 01:45:36] INFO: ONT VARIANT CALLING MODE SELECTED.
+[10-31-2026 01:45:36] INFO: MODE: PEPPER
+[10-31-2026 01:45:36] INFO: THRESHOLDS ARE SET TO: 
+[10-31-2026 01:45:36] INFO: MIN MAPQ:				1
+[10-31-2026 01:45:36] INFO: MIN SNP BASEQ:			1
+[10-31-2026 01:45:36] INFO: MIN INDEL BASEQ:			1
+[10-31-2026 01:45:36] INFO: MIN SNP FREQUENCY:			0.1
+[10-31-2026 01:45:36] INFO: MIN INSERT FREQUENCY:		0.1
+[10-31-2026 01:45:36] INFO: MIN DELETE FREQUENCY:		0.1
+[10-31-2026 01:45:36] INFO: MIN COVERAGE THRESHOLD:		3
+[10-31-2026 01:45:36] INFO: MIN CANDIDATE SUPPORT:		2
+[10-31-2026 01:45:36] INFO: MIN SNP CANDIDATE FREQUENCY:	0.1
+[10-31-2026 01:45:36] INFO: MIN INDEL CANDIDATE FREQUENCY:	0.1
+[10-31-2026 01:45:36] INFO: SKIP INDEL CANDIDATES:		False
+[10-31-2026 01:45:36] INFO: MAX ALLOWED CANDIDATE IN ONE SITE:	4
+[10-31-2026 01:45:36] INFO: MIN SNP PREDICTIVE VALUE:		1e-05
+[10-31-2026 01:45:36] INFO: MIN INSERT PREDICTIVE VALUE:	0.001
+[10-31-2026 01:45:36] INFO: MIN DELETE PREDICTIVE VALUE:	0.001
+[10-31-2026 01:45:36] INFO: SNP QV CUTOFF FOR RE-GENOTYPING:	15
+[10-31-2026 01:45:36] INFO: INDEL QV CUTOFF FOR RE-GENOTYPING:	30
+[10-31-2026 01:45:36] INFO: REPORT ALL SNPs ABOVE THRESHOLD:	0
+[10-31-2026 01:45:36] INFO: REPORT ALL INDELs ABOVE THRESHOLD:	0
+[10-31-2026 01:45:36] INFO: LOW COMPLEXITY REGION SETUP:
+[10-31-2026 01:45:36] INFO: MIN SNP PREDICTIVE VALUE:		1e-06
+[10-31-2026 01:45:36] INFO: MIN INSERT PREDICTIVE VALUE:	0.001
+[10-31-2026 01:45:36] INFO: MIN DELETE PREDICTIVE VALUE:	0.001
+[10-31-2026 01:45:36] INFO: SNP QV CUTOFF FOR RE-GENOTYPING:	20
+[10-31-2026 01:45:36] INFO: INDEL QV CUTOFF FOR RE-GENOTYPING:	35
+[10-31-2026 01:45:36] INFO: CALL VARIANT MODULE SELECTED
+[10-31-2026 01:45:36] INFO: RUN-ID: 10312026_014536
+[10-31-2026 01:45:36] INFO: IMAGE OUTPUT: /output/pepper/images_10312026_014536/
+[10-31-2026 01:45:36] INFO: STEP 1/3 GENERATING IMAGES:
+[10-31-2026 01:45:36] INFO: TOTAL CONTIGS: 1 TOTAL INTERVALS: 1 TOTAL BASES: 97318
+[10-31-2026 01:45:36] INFO: STARTING PROCESS: 0 FOR 1 INTERVALS
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+READ TAG: n_elements is zero
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+WARNING: The shape inference of prim::Constant type is missing, so it may result in wrong shape inference for the exported graph. Please consider adding it in symbolic function.
+[10-31-2026 01:46:05] INFO: THREAD 0 FINISHED SUCCESSFULLY.
+[10-31-2026 01:46:05] INFO: FINISHED IMAGE GENERATION
+[10-31-2026 01:46:05] INFO: TOTAL ELAPSED TIME FOR GENERATING IMAGES: 0 Min 29 Sec
+[10-31-2026 01:46:05] INFO: STEP 2/3 RUNNING INFERENCE
+[10-31-2026 01:46:05] INFO: OUTPUT: /output/pepper/predictions_10312026_014536/
+[10-31-2026 01:46:05] INFO: DISTRIBUTED CPU SETUP.
+[10-31-2026 01:46:05] INFO: TOTAL CALLERS: 8
+[10-31-2026 01:46:05] INFO: THREADS PER CALLER: 1
+[10-31-2026 01:46:06] INFO: MODEL LOADING TO ONNX
+[10-31-2026 01:46:06] INFO: SAVING MODEL TO ONNX
+/usr/local/lib/python3.8/dist-packages/torch/onnx/symbolic_opset9.py:2119: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with LSTM can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. 
+  warnings.warn("Exporting a model to ONNX with a batch_size other than 1, " +
+[10-31-2026 01:46:08] INFO: SETTING THREADS TO: 1.
+[10-31-2026 01:46:08] INFO: STARTING INFERENCE.
+[10-31-2026 01:46:08] INFO: TOTAL SUMMARIES: 0.
+[10-31-2026 01:46:09] INFO: THREAD 0 FINISHED SUCCESSFULLY.
+[10-31-2026 01:46:12] INFO: FINISHED PREDICTION
+[10-31-2026 01:46:12] INFO: ELAPSED TIME: 0 Min 3 Sec
+[10-31-2026 01:46:12] INFO: PREDICTION FINISHED SUCCESSFULLY. 
+[10-31-2026 01:46:12] INFO: TOTAL ELAPSED TIME FOR INFERENCE: 0 Min 6 Sec
+[10-31-2026 01:46:12] INFO: STEP 3/3 FINDING CANDIDATES
+[10-31-2026 01:46:12] INFO: OUTPUT: /output/pepper/
+[10-31-2026 01:46:12] INFO: STARTING CANDIDATE FINDING.
+[10-31-2026 01:46:12] INFO: FINISHED PROCESSING, TOTAL CANDIDATES FOUND: 13
+[10-31-2026 01:46:12] INFO: FINISHED PROCESSING, TOTAL VARIANTS IN PEPPER: 1
+[10-31-2026 01:46:12] INFO: FINISHED PROCESSING, TOTAL VARIANTS SELECTED FOR RE-GENOTYPING: 12
+[10-31-2026 01:46:12] INFO: FINISHED PROCESSING, TOTAL SNP VARIANTS SELECTED FOR RE-GENOTYPING: 12
+[10-31-2026 01:46:12] INFO: FINISHED PROCESSING, TOTAL INDEL VARIANTS SELECTED FOR RE-GENOTYPING: 0
+[10-31-2026 01:46:12] INFO: TOTAL TIME SPENT ON CANDIDATE FINDING: 0 Min 0 Sec
+[10-31-2026 01:46:12] INFO: TOTAL ELAPSED TIME FOR FINDING CANDIDATES: 0 Min 36 Sec
+
+real	0m54.733s
+user	0m36.573s
+sys	0m4.755s
+[10-31-2026 01:46:15] INFO: [3/10] RUNNING THE FOLLOWING COMMAND
+-------
+mv /output/pepper/PEPPER_VARIANT_FULL.vcf.gz /output/intermediate_files/; 
+mv /output/pepper/PEPPER_VARIANT_FULL.vcf.gz.tbi /output/intermediate_files/; 
+mv /output/pepper/PEPPER_VARIANT_OUTPUT_PEPPER.vcf.gz /output/intermediate_files/; 
+mv /output/pepper/PEPPER_VARIANT_OUTPUT_PEPPER.vcf.gz.tbi /output/intermediate_files/; 
+mv /output/pepper/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING.vcf.gz /output/intermediate_files/; 
+mv /output/pepper/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING.vcf.gz.tbi /output/intermediate_files/; 
+mv /output/pepper/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz /output/intermediate_files/; 
+mv /output/pepper/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz.tbi /output/intermediate_files/; 
+mv /output/pepper/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz /output/intermediate_files/; 
+mv /output/pepper/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz.tbi /output/intermediate_files/; 
+rm -rf /output/pepper/; 
+echo "CONTIGS FOUND IN PEPPER VCF:"; 
+zcat /output/intermediate_files/PEPPER_VARIANT_FULL.vcf.gz | grep -v '#' | cut -f1 | uniq
+-------
+CONTIGS FOUND IN PEPPER VCF:
+chr13
+[10-31-2026 01:46:16] INFO: [4/10] RUNNING THE FOLLOWING COMMAND
+-------
+time margin phase /input.bam /reference.fa /output/intermediate_files/PEPPER_VARIANT_FULL.vcf.gz /opt/margin_dir/params/phase/allParams.haplotag.ont-r94g507.snp.json -t 8 -r chr13:28003274-28100592 -V -o /output/intermediate_files/PHASED.PEPPER_MARGIN 2>&1 | tee /output/logs/2_margin_haplotag.log;
+samtools index -@8 /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam
+-------
+Running OpenMP with 8 threads.
+> Parsing model parameters from file: /opt/margin_dir/params/phase/allParams.haplotag.ont-r94g507.snp.json
+> Parsed 13 total VCF entries from /output/intermediate_files/PEPPER_VARIANT_FULL.vcf.gz; kept 1 HETs, skipped 0 for region, 11 for not being PASS, 1 for being homozygous, 0 for being INDEL
+> Set up bam chunker in 1s with chunk size 100000 and overlap 10000 (for region=chr13:28003274-28100592), resulting in 1 total chunks
+> Ordering chunks by estimated depth
+> Setup complete, beginning run
+> Starting merge
+  Merging took 0s
+> Writing haplotagged BAM to /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam 
+  Separated reads with divisions: H1 0, H2 0, and H0 84025
+> Wrote haplotagged BAM in 16s
+> Finished phasing in 27s.
+
+real	0m27.184s
+user	1m38.650s
+sys	0m1.167s
+[10-31-2026 01:46:48] INFO: [5/10] RUNNING THE FOLLOWING COMMAND
+-------
+time /opt/deepvariant/bin/run_deepvariant --model_type=WGS --customized_model=/opt/dv_models/ont_deepvariant_vc/dv_ont_r10_q20_vc_model_snp --ref=/reference.fa --reads=/output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam --output_vcf=/output/intermediate_files/DEEPVARIANT_OUTPUT_SNP.vcf.gz --regions="chr13:28003274-28100592" --sample_name="barcode01" --intermediate_results_dir=/output/dv_intermediate_outputs/ --num_shards=8 --make_examples_extra_args="alt_aligned_pileup=none,realign_reads=false,partition_size=10000,min_mapping_quality=1,min_base_quality=1,sort_by_haplotypes=true,parse_sam_aux_fields=true,add_hp_channel=true,variant_caller=vcf_candidate_importer,proposed_variants=/output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz" --postprocess_variants_extra_args="use_multiallelic_model=True" 2>&1 | tee /output/logs/5.1_DeepVariant_SNP.log
+-------
+2026-10-31 01:46:54.240357: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+I1031 01:47:03.070914 140710874568512 run_deepvariant.py:341] Creating a directory for intermediate results in /output/dv_intermediate_outputs/
+I1031 01:47:03.090666 140710874568512 run_deepvariant.py:362] You set --customized_model. Instead of using the default model for WGS, `call_variants` step will load /opt/dv_models/ont_deepvariant_vc/dv_ont_r10_q20_vc_model_snp* instead.
+
+***** Intermediate results will be written to /output/dv_intermediate_outputs/ in docker. ****
+
+
+***** Running the command:*****
+time seq 0 7 | parallel -q --halt 2 --line-buffer /opt/deepvariant/bin/make_examples --mode calling --ref "/reference.fa" --reads "/output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam" --examples "/output/dv_intermediate_outputs/make_examples.tfrecord@8.gz" --add_hp_channel --alt_aligned_pileup "none" --min_base_quality "1" --min_mapping_quality "1" --parse_sam_aux_fields --partition_size "10000" --proposed_variants "/output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz" --norealign_reads --regions "chr13:28003274-28100592" --sample_name "barcode01" --sort_by_haplotypes --variant_caller "vcf_candidate_importer" --task {}
+
+2026-10-31 01:47:04.532513: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:47:04.532414: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:47:04.532414: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:47:04.532403: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:47:04.591154: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:47:04.572208: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:47:04.633599: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:47:04.657112: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+I1031 01:47:06.490867 139933244794688 make_examples_core.py:239] Task 7/8: Preparing inputs
+I1031 01:47:06.493307 139933244794688 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.677111 139933244794688 make_examples_core.py:239] Task 7/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:47:06.490872 139871688914752 make_examples_core.py:239] Task 5/8: Preparing inputs
+I1031 01:47:06.493425 139871688914752 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.672945 139871688914752 make_examples_core.py:239] Task 5/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:47:06.490785 139795633743680 make_examples_core.py:239] Task 4/8: Preparing inputs
+I1031 01:47:06.493449 139795633743680 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.677727 139795633743680 make_examples_core.py:239] Task 4/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:47:06.471265 139904054339392 make_examples_core.py:239] Task 6/8: Preparing inputs
+I1031 01:47:06.488536 139904054339392 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.671465 139904054339392 make_examples_core.py:239] Task 6/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:47:06.474302 139668490950464 make_examples_core.py:239] Task 3/8: Preparing inputs
+I1031 01:47:06.491493 139668490950464 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.664036 139668490950464 make_examples_core.py:239] Task 3/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:47:06.822891 139933244794688 make_examples_core.py:239] Task 7/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:47:06.837839 139933244794688 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz with NativeVcfReader
+I1031 01:47:06.846906 139933244794688 make_examples_core.py:239] Task 7/8: Filtering regions took 0.024 seconds and reduced the number of regions to process from 1 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:47:06.848667 139933244794688 make_examples_core.py:239] Task 7/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:47:06.849049: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:47:06.948129 139933244794688 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.799606 140644116485952 make_examples_core.py:239] Task 0/8: Preparing inputs
+I1031 01:47:06.801145 140644116485952 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.855774 140644116485952 make_examples_core.py:239] Task 0/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:47:06.938427 140644116485952 make_examples_core.py:239] Task 0/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:47:06.946974 140644116485952 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz with NativeVcfReader
+I1031 01:47:06.953859 140644116485952 make_examples_core.py:239] Task 0/8: Filtering regions took 0.015 seconds and reduced the number of regions to process from 2 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:47:06.955178 140644116485952 make_examples_core.py:239] Task 0/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:47:06.955483: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:47:06.762183 139871688914752 make_examples_core.py:239] Task 5/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:47:06.783874 139871688914752 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz with NativeVcfReader
+I1031 01:47:06.795568 139871688914752 make_examples_core.py:239] Task 5/8: Filtering regions took 0.033 seconds and reduced the number of regions to process from 1 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:47:06.797229 139871688914752 make_examples_core.py:239] Task 5/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:47:06.797597: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:47:06.905053 139871688914752 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.795238 139795633743680 make_examples_core.py:239] Task 4/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:47:06.803114 139795633743680 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz with NativeVcfReader
+I1031 01:47:06.810066 139795633743680 make_examples_core.py:239] Task 4/8: Filtering regions took 0.015 seconds and reduced the number of regions to process from 1 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:47:06.811363 139795633743680 make_examples_core.py:239] Task 4/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:47:06.811746: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:47:06.896257 139795633743680 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.864944 140313055352640 make_examples_core.py:239] Task 1/8: Preparing inputs
+I1031 01:47:06.867104 140313055352640 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.919965 140313055352640 make_examples_core.py:239] Task 1/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:47:06.985024 140313055352640 make_examples_core.py:239] Task 1/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:47:06.819251 140393276524352 make_examples_core.py:239] Task 2/8: Preparing inputs
+I1031 01:47:06.821220 140393276524352 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.874373 140393276524352 make_examples_core.py:239] Task 2/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:47:06.950925 140393276524352 make_examples_core.py:239] Task 2/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:47:06.959132 140393276524352 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz with NativeVcfReader
+I1031 01:47:06.966126 140393276524352 make_examples_core.py:239] Task 2/8: Filtering regions took 0.015 seconds and reduced the number of regions to process from 1 to 1 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:47:06.967367 140393276524352 make_examples_core.py:239] Task 2/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:47:06.967668: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:47:06.798593 139904054339392 make_examples_core.py:239] Task 6/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:47:06.806891 139904054339392 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz with NativeVcfReader
+I1031 01:47:06.814059 139904054339392 make_examples_core.py:239] Task 6/8: Filtering regions took 0.015 seconds and reduced the number of regions to process from 1 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:47:06.815291 139904054339392 make_examples_core.py:239] Task 6/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:47:06.815572: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:47:06.896180 139904054339392 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:06.981386 139904054339392 make_examples_core.py:239] Task 6/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00006-of-00008.gz
+I1031 01:47:06.981595 139904054339392 make_examples_core.py:239] Task 6/8: Overhead for preparing inputs: 0 seconds
+I1031 01:47:06.747971 139668490950464 make_examples_core.py:239] Task 3/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:47:06.783801 139668490950464 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz with NativeVcfReader
+I1031 01:47:06.792247 139668490950464 make_examples_core.py:239] Task 3/8: Filtering regions took 0.044 seconds and reduced the number of regions to process from 1 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:47:06.794025 139668490950464 make_examples_core.py:239] Task 3/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:47:06.794408: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:47:06.905059 139668490950464 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:07.135602 139933244794688 make_examples_core.py:239] Task 7/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00007-of-00008.gz
+I1031 01:47:07.135834 139933244794688 make_examples_core.py:239] Task 7/8: Overhead for preparing inputs: 0 seconds
+I1031 01:47:07.147123 139933244794688 make_examples_core.py:239] Task 7/8: Found 0 candidate variants
+I1031 01:47:07.147346 139933244794688 make_examples_core.py:239] Task 7/8: Created 0 examples
+I1031 01:47:07.032801 140644116485952 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:07.114673 140644116485952 make_examples_core.py:239] Task 0/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00000-of-00008.gz
+I1031 01:47:07.114866 140644116485952 make_examples_core.py:239] Task 0/8: Overhead for preparing inputs: 0 seconds
+I1031 01:47:07.127112 140644116485952 make_examples_core.py:239] Task 0/8: Found 0 candidate variants
+I1031 01:47:07.127310 140644116485952 make_examples_core.py:239] Task 0/8: Created 0 examples
+I1031 01:47:07.052803 139871688914752 make_examples_core.py:239] Task 5/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00005-of-00008.gz
+I1031 01:47:07.053024 139871688914752 make_examples_core.py:239] Task 5/8: Overhead for preparing inputs: 0 seconds
+I1031 01:47:07.072213 139871688914752 make_examples_core.py:239] Task 5/8: Found 0 candidate variants
+I1031 01:47:07.072421 139871688914752 make_examples_core.py:239] Task 5/8: Created 0 examples
+I1031 01:47:06.989876 139795633743680 make_examples_core.py:239] Task 4/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00004-of-00008.gz
+I1031 01:47:06.990035 139795633743680 make_examples_core.py:239] Task 4/8: Overhead for preparing inputs: 0 seconds
+I1031 01:47:07.004815 139795633743680 make_examples_core.py:239] Task 4/8: Found 0 candidate variants
+I1031 01:47:07.004971 139795633743680 make_examples_core.py:239] Task 4/8: Created 0 examples
+I1031 01:47:06.992878 140313055352640 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_SNPs.vcf.gz with NativeVcfReader
+I1031 01:47:06.999771 140313055352640 make_examples_core.py:239] Task 1/8: Filtering regions took 0.015 seconds and reduced the number of regions to process from 2 to 1 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:47:07.000722 140313055352640 make_examples_core.py:239] Task 1/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:47:07.001070: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:47:07.084268 140313055352640 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:07.235747 140313055352640 make_examples_core.py:239] Task 1/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00001-of-00008.gz
+I1031 01:47:07.235938 140313055352640 make_examples_core.py:239] Task 1/8: Overhead for preparing inputs: 0 seconds
+I1031 01:47:07.045425 140393276524352 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:47:07.128393 140393276524352 make_examples_core.py:239] Task 2/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00002-of-00008.gz
+I1031 01:47:07.128558 140393276524352 make_examples_core.py:239] Task 2/8: Overhead for preparing inputs: 0 seconds
+I1031 01:47:07.000519 139904054339392 make_examples_core.py:239] Task 6/8: Found 0 candidate variants
+I1031 01:47:07.000620 139904054339392 make_examples_core.py:239] Task 6/8: Created 0 examples
+I1031 01:47:07.025416 139668490950464 make_examples_core.py:239] Task 3/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00003-of-00008.gz
+I1031 01:47:07.025657 139668490950464 make_examples_core.py:239] Task 3/8: Overhead for preparing inputs: 0 seconds
+I1031 01:47:07.036944 139668490950464 make_examples_core.py:239] Task 3/8: Found 0 candidate variants
+I1031 01:47:07.037138 139668490950464 make_examples_core.py:239] Task 3/8: Created 0 examples
+2026-10-31 01:47:07.506621: W third_party/nucleus/io/sam_reader.cc:590] Aux field parsing failure in read d62966ba-1528-4b5c-a34c-2ad145108c1e: Data loss: n_elements is zero
+2026-10-31 01:47:17.909880: W third_party/nucleus/io/sam_reader.cc:590] Aux field parsing failure in read 5c07dc16-9b92-4145-8070-16c9703587a2: Data loss: n_elements is zero
+I1031 01:47:19.666967 140313055352640 make_examples_core.py:239] Task 1/8: 7 candidates (7 examples) [12.43s elapsed]
+I1031 01:47:19.707474 140313055352640 make_examples_core.py:239] Task 1/8: Found 7 candidate variants
+I1031 01:47:19.707624 140313055352640 make_examples_core.py:239] Task 1/8: Created 7 examples
+I1031 01:47:23.716865 140393276524352 make_examples_core.py:239] Task 2/8: 5 candidates (7 examples) [16.59s elapsed]
+I1031 01:47:23.761778 140393276524352 make_examples_core.py:239] Task 2/8: Found 5 candidate variants
+I1031 01:47:23.761927 140393276524352 make_examples_core.py:239] Task 2/8: Created 7 examples
+
+real	0m21.205s
+user	0m48.339s
+sys	0m9.750s
+
+***** Running the command:*****
+time /opt/deepvariant/bin/call_variants --outfile "/output/dv_intermediate_outputs/call_variants_output.tfrecord.gz" --examples "/output/dv_intermediate_outputs/make_examples.tfrecord@8.gz" --checkpoint "/opt/dv_models/ont_deepvariant_vc/dv_ont_r10_q20_vc_model_snp" --openvino_model_dir "/output/dv_intermediate_outputs/"
+
+2026-10-31 01:47:25.311759: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+I1031 01:47:27.466142 140042927400768 call_variants.py:336] Shape of input examples: [100, 221, 7]
+2026-10-31 01:47:27.603667: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-10-31 01:47:27.686821: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcuda.so.1
+2026-10-31 01:47:27.747051: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:47:27.747231: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1733] Found device 0 with properties: 
+pciBusID: 0000:01:00.0 name: NVIDIA GeForce RTX 4080 computeCapability: 8.9
+coreClock: 2.505GHz coreCount: 76 deviceMemorySize: 15.69GiB deviceMemoryBandwidth: 667.63GiB/s
+2026-10-31 01:47:27.747257: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:47:27.948766: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcublas.so.11
+2026-10-31 01:47:27.948874: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcublasLt.so.11
+2026-10-31 01:47:27.987882: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcufft.so.10
+2026-10-31 01:47:28.039277: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcurand.so.10
+2026-10-31 01:47:28.083311: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcusolver.so.11
+2026-10-31 01:47:28.162178: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcusparse.so.11
+2026-10-31 01:47:28.182298: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudnn.so.8
+2026-10-31 01:47:28.182449: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:47:28.182636: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:47:28.195914: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1871] Adding visible gpu devices: 0
+2026-10-31 01:47:28.216099: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:47:30.942328: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1258] Device interconnect StreamExecutor with strength 1 edge matrix:
+2026-10-31 01:47:30.942372: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1264]      0 
+2026-10-31 01:47:30.942380: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1277] 0:   N 
+2026-10-31 01:47:30.942568: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:47:30.942726: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:47:30.942842: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:47:30.942954: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1418] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14135 MB memory) -> physical GPU (device: 0, name: NVIDIA GeForce RTX 4080, pci bus id: 0000:01:00.0, compute capability: 8.9)
+2026-10-31 01:47:31.108294: I tensorflow/core/platform/profile_utils/cpu_utils.cc:114] CPU Frequency: 2995200000 Hz
+WARNING:tensorflow:Using temporary folder as model directory: /tmp/tmpmzywuxdf
+W1031 01:47:31.266199 140042927400768 estimator.py:1846] Using temporary folder as model directory: /tmp/tmpmzywuxdf
+INFO:tensorflow:Using config: {'_model_dir': '/tmp/tmpmzywuxdf', '_tf_random_seed': None, '_save_summary_steps': 100, '_save_checkpoints_steps': None, '_save_checkpoints_secs': 600, '_session_config': , '_keep_checkpoint_max': 100000, '_keep_checkpoint_every_n_hours': 10000, '_log_step_count_steps': 100, '_train_distribute': None, '_device_fn': None, '_protocol': None, '_eval_distribute': None, '_experimental_distribute': None, '_experimental_max_worker_delay_secs': None, '_session_creation_timeout_secs': 7200, '_checkpoint_save_graph_def': True, '_service': None, '_cluster_spec': ClusterSpec({}), '_task_type': 'worker', '_task_id': 0, '_global_id_in_cluster': 0, '_master': '', '_evaluation_master': '', '_is_chief': True, '_num_ps_replicas': 0, '_num_worker_replicas': 1}
+I1031 01:47:31.266511 140042927400768 estimator.py:191] Using config: {'_model_dir': '/tmp/tmpmzywuxdf', '_tf_random_seed': None, '_save_summary_steps': 100, '_save_checkpoints_steps': None, '_save_checkpoints_secs': 600, '_session_config': , '_keep_checkpoint_max': 100000, '_keep_checkpoint_every_n_hours': 10000, '_log_step_count_steps': 100, '_train_distribute': None, '_device_fn': None, '_protocol': None, '_eval_distribute': None, '_experimental_distribute': None, '_experimental_max_worker_delay_secs': None, '_session_creation_timeout_secs': 7200, '_checkpoint_save_graph_def': True, '_service': None, '_cluster_spec': ClusterSpec({}), '_task_type': 'worker', '_task_id': 0, '_global_id_in_cluster': 0, '_master': '', '_evaluation_master': '', '_is_chief': True, '_num_ps_replicas': 0, '_num_worker_replicas': 1}
+I1031 01:47:31.266707 140042927400768 call_variants.py:426] Writing calls to /output/dv_intermediate_outputs/call_variants_output.tfrecord.gz
+INFO:tensorflow:Calling model_fn.
+I1031 01:47:31.553976 140042927400768 estimator.py:1162] Calling model_fn.
+/usr/local/lib/python3.8/dist-packages/tensorflow/python/keras/engine/base_layer_v1.py:1692: UserWarning: `layer.apply` is deprecated and will be removed in a future version. Please use `layer.__call__` method instead.
+  warnings.warn('`layer.apply` is deprecated and '
+INFO:tensorflow:Done calling model_fn.
+I1031 01:47:34.815263 140042927400768 estimator.py:1164] Done calling model_fn.
+INFO:tensorflow:Graph was finalized.
+I1031 01:47:35.414563 140042927400768 monitored_session.py:247] Graph was finalized.
+2026-10-31 01:47:35.415050: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:47:35.415232: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1733] Found device 0 with properties: 
+pciBusID: 0000:01:00.0 name: NVIDIA GeForce RTX 4080 computeCapability: 8.9
+coreClock: 2.505GHz coreCount: 76 deviceMemorySize: 15.69GiB deviceMemoryBandwidth: 667.63GiB/s
+2026-10-31 01:47:35.415292: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:47:35.415403: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:47:35.415486: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1871] Adding visible gpu devices: 0
+2026-10-31 01:47:35.415520: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1258] Device interconnect StreamExecutor with strength 1 edge matrix:
+2026-10-31 01:47:35.415526: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1264]      0 
+2026-10-31 01:47:35.415531: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1277] 0:   N 
+2026-10-31 01:47:35.415593: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:47:35.415707: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:47:35.415798: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1418] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14135 MB memory) -> physical GPU (device: 0, name: NVIDIA GeForce RTX 4080, pci bus id: 0000:01:00.0, compute capability: 8.9)
+INFO:tensorflow:Restoring parameters from /opt/dv_models/ont_deepvariant_vc/dv_ont_r10_q20_vc_model_snp
+I1031 01:47:35.415936 140042927400768 saver.py:1298] Restoring parameters from /opt/dv_models/ont_deepvariant_vc/dv_ont_r10_q20_vc_model_snp
+INFO:tensorflow:Running local_init_op.
+I1031 01:47:37.822252 140042927400768 session_manager.py:531] Running local_init_op.
+INFO:tensorflow:Done running local_init_op.
+I1031 01:47:37.851743 140042927400768 session_manager.py:534] Done running local_init_op.
+2026-10-31 01:47:38.313378: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:176] None of the MLIR Optimization Passes are enabled (registered 2)
+INFO:tensorflow:Reloading EMA...
+I1031 01:47:38.344454 140042927400768 modeling.py:416] Reloading EMA...
+INFO:tensorflow:Restoring parameters from /opt/dv_models/ont_deepvariant_vc/dv_ont_r10_q20_vc_model_snp
+I1031 01:47:38.344691 140042927400768 saver.py:1298] Restoring parameters from /opt/dv_models/ont_deepvariant_vc/dv_ont_r10_q20_vc_model_snp
+2026-10-31 01:47:40.465059: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudnn.so.8
+2026-10-31 01:47:43.789823: I tensorflow/stream_executor/cuda/cuda_dnn.cc:359] Loaded cuDNN version 8200
+2026-10-31 01:47:50.061975: W tensorflow/stream_executor/gpu/asm_compiler.cc:191] Falling back to the CUDA driver for PTX compilation; ptxas does not support CC 8.9
+2026-10-31 01:47:50.062007: W tensorflow/stream_executor/gpu/asm_compiler.cc:194] Used ptxas at ptxas
+2026-10-31 01:47:50.062097: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Unimplemented: ptxas ptxas too old. Falling back to the driver to compile.
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+2026-10-31 01:47:50.238348: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcublas.so.11
+2026-10-31 01:47:54.147323: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcublasLt.so.11
+I1031 01:47:54.854464 140042927400768 call_variants.py:442] Processed 1 examples in 1 batches [2356.479 sec per 100]
+I1031 01:47:55.067972 140042927400768 call_variants.py:448] Processed 14 examples in 1 batches [168.326 sec per 100]
+I1031 01:47:55.068125 140042927400768 call_variants.py:451] Done calling variants from a total of 14 examples.
+
+real	0m33.811s
+user	0m10.904s
+sys	0m3.591s
+
+***** Running the command:*****
+time /opt/deepvariant/bin/postprocess_variants --ref "/reference.fa" --infile "/output/dv_intermediate_outputs/call_variants_output.tfrecord.gz" --outfile "/output/intermediate_files/DEEPVARIANT_OUTPUT_SNP.vcf.gz" --sample_name "barcode01" --use_multiallelic_model
+
+2026-10-31 01:47:59.057817: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+I1031 01:48:01.334598 139725655725888 postprocess_variants.py:1115] Using sample name from call_variants output. Sample name: barcode01
+I1031 01:48:01.334867 139725655725888 postprocess_variants.py:1118] --sample_name is set but was not used.
+2026-10-31 01:48:01.335822: I deepvariant/postprocess_variants.cc:88] Read from: /output/dv_intermediate_outputs/call_variants_output.tfrecord.gz
+2026-10-31 01:48:01.335954: I deepvariant/postprocess_variants.cc:103] Total #entries in single_site_calls = 14
+I1031 01:48:01.360005 139725655725888 postprocess_variants.py:1180] CVO sorting took 0.00040908654530843097 minutes
+I1031 01:48:01.360221 139725655725888 postprocess_variants.py:1183] Transforming call_variants_output to variants.
+I1031 01:48:01.360532 139725655725888 postprocess_variants.py:1204] Writing variants to VCF.
+I1031 01:48:01.360577 139725655725888 postprocess_variants.py:774] Writing output to VCF file: /output/intermediate_files/DEEPVARIANT_OUTPUT_SNP.vcf.gz
+I1031 01:48:01.368372 139725655725888 genomics_writer.py:175] Writing /output/intermediate_files/DEEPVARIANT_OUTPUT_SNP.vcf.gz with NativeVcfWriter
+WARNING:tensorflow:SavedModel saved prior to TF 2.5 detected when loading Keras model. Please ensure that you are saving the model with model.save() or tf.keras.models.save_model(), *NOT* tf.saved_model.save(). To confirm, there should be a file named "keras_metadata.pb" in the SavedModel directory.
+W1031 01:48:01.370898 139725655725888 load.py:133] SavedModel saved prior to TF 2.5 detected when loading Keras model. Please ensure that you are saving the model with model.save() or tf.keras.models.save_model(), *NOT* tf.saved_model.save(). To confirm, there should be a file named "keras_metadata.pb" in the SavedModel directory.
+2026-10-31 01:48:01.375258: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcuda.so.1
+2026-10-31 01:48:01.396237: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:48:01.396375: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1733] Found device 0 with properties: 
+pciBusID: 0000:01:00.0 name: NVIDIA GeForce RTX 4080 computeCapability: 8.9
+coreClock: 2.505GHz coreCount: 76 deviceMemorySize: 15.69GiB deviceMemoryBandwidth: 667.63GiB/s
+2026-10-31 01:48:01.396392: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:48:01.399178: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcublas.so.11
+2026-10-31 01:48:01.399233: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcublasLt.so.11
+2026-10-31 01:48:01.400231: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcufft.so.10
+2026-10-31 01:48:01.400476: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcurand.so.10
+2026-10-31 01:48:01.400958: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcusolver.so.11
+2026-10-31 01:48:01.401770: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcusparse.so.11
+2026-10-31 01:48:01.401960: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudnn.so.8
+2026-10-31 01:48:01.402055: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:48:01.402226: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:48:01.402323: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1871] Adding visible gpu devices: 0
+2026-10-31 01:48:01.402566: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-10-31 01:48:01.404132: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:48:01.404266: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1733] Found device 0 with properties: 
+pciBusID: 0000:01:00.0 name: NVIDIA GeForce RTX 4080 computeCapability: 8.9
+coreClock: 2.505GHz coreCount: 76 deviceMemorySize: 15.69GiB deviceMemoryBandwidth: 667.63GiB/s
+2026-10-31 01:48:01.404314: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:48:01.404430: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:48:01.404515: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1871] Adding visible gpu devices: 0
+2026-10-31 01:48:01.404552: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:48:01.929742: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1258] Device interconnect StreamExecutor with strength 1 edge matrix:
+2026-10-31 01:48:01.929785: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1264]      0 
+2026-10-31 01:48:01.929794: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1277] 0:   N 
+2026-10-31 01:48:01.929973: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:48:01.930134: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:48:01.930251: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:937] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-10-31 01:48:01.930373: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1418] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14135 MB memory) -> physical GPU (device: 0, name: NVIDIA GeForce RTX 4080, pci bus id: 0000:01:00.0, compute capability: 8.9)
+I1031 01:48:02.497983 139725655725888 postprocess_variants.py:783] 1 variants written.
+I1031 01:48:02.566822 139725655725888 postprocess_variants.py:1211] VCF creation took 0.02010426123936971 minutes
+I1031 01:48:02.580759 139725655725888 genomics_reader.py:222] Reading /output/intermediate_files/DEEPVARIANT_OUTPUT_SNP.vcf.gz with NativeVcfReader
+
+real	0m5.026s
+user	0m3.323s
+sys	0m1.373s
+
+real	1m14.639s
+user	1m4.499s
+sys	0m15.592s
+[10-31-2026 01:48:03] INFO: [6/10] RUNNING THE FOLLOWING COMMAND
+-------
+time /opt/deepvariant/bin/run_deepvariant --model_type=WGS --customized_model=/opt/dv_models/ont_deepvariant_vc/dv_ont_r10_q20_vc_model_indel --ref=/reference.fa --reads=/output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam --output_vcf=/output/intermediate_files/DEEPVARIANT_OUTPUT_INDEL.vcf.gz --regions="chr13:28003274-28100592" --sample_name="barcode01" --intermediate_results_dir=/output/dv_intermediate_outputs/ --num_shards=8 --make_examples_extra_args="alt_aligned_pileup=rows,realign_reads=false,partition_size=10000,min_mapping_quality=1,min_base_quality=1,sort_by_haplotypes=true,parse_sam_aux_fields=true,add_hp_channel=true,variant_caller=vcf_candidate_importer,proposed_variants=/output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz" --postprocess_variants_extra_args="use_multiallelic_model=True" 2>&1 | tee /output/logs/5.2_DeepVariant_INDEL.log
+-------
+2026-10-31 01:48:03.717885: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+I1031 01:48:04.836342 140454841132864 run_deepvariant.py:345] Re-using the directory for intermediate results in /output/dv_intermediate_outputs/
+I1031 01:48:04.836739 140454841132864 run_deepvariant.py:362] You set --customized_model. Instead of using the default model for WGS, `call_variants` step will load /opt/dv_models/ont_deepvariant_vc/dv_ont_r10_q20_vc_model_indel* instead.
+
+***** Intermediate results will be written to /output/dv_intermediate_outputs/ in docker. ****
+
+
+***** Running the command:*****
+time seq 0 7 | parallel -q --halt 2 --line-buffer /opt/deepvariant/bin/make_examples --mode calling --ref "/reference.fa" --reads "/output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam" --examples "/output/dv_intermediate_outputs/make_examples.tfrecord@8.gz" --add_hp_channel --alt_aligned_pileup "rows" --min_base_quality "1" --min_mapping_quality "1" --parse_sam_aux_fields --partition_size "10000" --proposed_variants "/output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz" --norealign_reads --regions "chr13:28003274-28100592" --sample_name "barcode01" --sort_by_haplotypes --variant_caller "vcf_candidate_importer" --task {}
+
+2026-10-31 01:48:05.687721: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:48:05.687720: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:48:05.687710: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:48:05.688680: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:48:05.687721: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:48:05.803970: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:48:05.763419: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+2026-10-31 01:48:05.865924: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+I1031 01:48:07.554490 140553669822272 make_examples_core.py:239] Task 7/8: Preparing inputs
+I1031 01:48:07.556602 140553669822272 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:07.390564 140658601252672 make_examples_core.py:239] Task 1/8: Preparing inputs
+I1031 01:48:07.392017 140658601252672 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:07.455879 140658601252672 make_examples_core.py:239] Task 1/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:48:07.364655 139625950488384 make_examples_core.py:239] Task 5/8: Preparing inputs
+I1031 01:48:07.366200 139625950488384 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:07.420533 139625950488384 make_examples_core.py:239] Task 5/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:48:07.576332 139625950488384 make_examples_core.py:239] Task 5/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:48:07.350415 140171973191488 make_examples_core.py:239] Task 0/8: Preparing inputs
+I1031 01:48:07.352431 140171973191488 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:07.406070 140171973191488 make_examples_core.py:239] Task 0/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:48:07.557076 140171973191488 make_examples_core.py:239] Task 0/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:48:07.657418 140553669822272 make_examples_core.py:239] Task 7/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:48:07.807930 140553669822272 make_examples_core.py:239] Task 7/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:48:07.816286 140553669822272 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz with NativeVcfReader
+I1031 01:48:07.823193 140553669822272 make_examples_core.py:239] Task 7/8: Filtering regions took 0.015 seconds and reduced the number of regions to process from 1 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:48:07.824319 140553669822272 make_examples_core.py:239] Task 7/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:48:07.824694: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:48:07.594968 140658601252672 make_examples_core.py:239] Task 1/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:48:07.606132 140658601252672 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz with NativeVcfReader
+I1031 01:48:07.651089 140658601252672 make_examples_core.py:239] Task 1/8: Filtering regions took 0.056 seconds and reduced the number of regions to process from 2 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:48:07.652384 140658601252672 make_examples_core.py:239] Task 1/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:48:07.652637: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:48:07.799848 140658601252672 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:07.596750 140198448965440 make_examples_core.py:239] Task 3/8: Preparing inputs
+I1031 01:48:07.598716 140198448965440 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:07.776701 140198448965440 make_examples_core.py:239] Task 3/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:48:07.592645 139625950488384 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz with NativeVcfReader
+I1031 01:48:07.603305 139625950488384 make_examples_core.py:239] Task 5/8: Filtering regions took 0.027 seconds and reduced the number of regions to process from 1 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:48:07.604767 139625950488384 make_examples_core.py:239] Task 5/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:48:07.605008: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:48:07.818262 139625950488384 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:07.592364 140171973191488 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz with NativeVcfReader
+I1031 01:48:07.600324 140171973191488 make_examples_core.py:239] Task 0/8: Filtering regions took 0.043 seconds and reduced the number of regions to process from 2 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:48:07.601737 140171973191488 make_examples_core.py:239] Task 0/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:48:07.601979: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:48:07.984478 140553669822272 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.059304 140553669822272 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.082587 140553669822272 make_examples_core.py:239] Task 7/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00007-of-00008.gz
+I1031 01:48:08.082769 140553669822272 make_examples_core.py:239] Task 7/8: Overhead for preparing inputs: 0 seconds
+I1031 01:48:08.099558 140553669822272 make_examples_core.py:239] Task 7/8: Found 0 candidate variants
+I1031 01:48:08.099766 140553669822272 make_examples_core.py:239] Task 7/8: Created 0 examples
+I1031 01:48:08.051939 139873680672576 make_examples_core.py:239] Task 2/8: Preparing inputs
+I1031 01:48:08.053493 139873680672576 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.106527 139873680672576 make_examples_core.py:239] Task 2/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:48:07.967872 140658601252672 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:07.982587 140658601252672 make_examples_core.py:239] Task 1/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00001-of-00008.gz
+I1031 01:48:07.982725 140658601252672 make_examples_core.py:239] Task 1/8: Overhead for preparing inputs: 0 seconds
+I1031 01:48:08.001657 140658601252672 make_examples_core.py:239] Task 1/8: Found 0 candidate variants
+I1031 01:48:08.001827 140658601252672 make_examples_core.py:239] Task 1/8: Created 0 examples
+I1031 01:48:07.859275 140198448965440 make_examples_core.py:239] Task 3/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:48:07.870912 140198448965440 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz with NativeVcfReader
+I1031 01:48:07.879133 140198448965440 make_examples_core.py:239] Task 3/8: Filtering regions took 0.02 seconds and reduced the number of regions to process from 1 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:48:07.949384 140198448965440 make_examples_core.py:239] Task 3/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:48:07.949828: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:48:08.025033 140198448965440 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.083230 139625950488384 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.101761 139625950488384 make_examples_core.py:239] Task 5/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00005-of-00008.gz
+I1031 01:48:08.101964 139625950488384 make_examples_core.py:239] Task 5/8: Overhead for preparing inputs: 0 seconds
+I1031 01:48:07.848943 140171973191488 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.053834 140171973191488 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.076603 140171973191488 make_examples_core.py:239] Task 0/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00000-of-00008.gz
+I1031 01:48:08.076793 140171973191488 make_examples_core.py:239] Task 0/8: Overhead for preparing inputs: 0 seconds
+I1031 01:48:08.090947 140171973191488 make_examples_core.py:239] Task 0/8: Found 0 candidate variants
+I1031 01:48:08.091132 140171973191488 make_examples_core.py:239] Task 0/8: Created 0 examples
+I1031 01:48:07.992562 140489977718592 make_examples_core.py:239] Task 4/8: Preparing inputs
+I1031 01:48:07.994658 140489977718592 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.048337 140489977718592 make_examples_core.py:239] Task 4/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:48:08.188596 139873680672576 make_examples_core.py:239] Task 2/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:48:08.196656 139873680672576 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz with NativeVcfReader
+I1031 01:48:08.203742 139873680672576 make_examples_core.py:239] Task 2/8: Filtering regions took 0.015 seconds and reduced the number of regions to process from 1 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:48:08.204674 139873680672576 make_examples_core.py:239] Task 2/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:48:08.204909: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:48:08.282329 139873680672576 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.120166 140198448965440 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.137465 140198448965440 make_examples_core.py:239] Task 3/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00003-of-00008.gz
+I1031 01:48:08.137668 140198448965440 make_examples_core.py:239] Task 3/8: Overhead for preparing inputs: 0 seconds
+I1031 01:48:08.150216 140198448965440 make_examples_core.py:239] Task 3/8: Found 0 candidate variants
+I1031 01:48:08.150434 140198448965440 make_examples_core.py:239] Task 3/8: Created 0 examples
+I1031 01:48:08.189986 140271152494400 make_examples_core.py:239] Task 6/8: Preparing inputs
+I1031 01:48:08.191518 140271152494400 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.244669 140271152494400 make_examples_core.py:239] Task 6/8: Common contigs are ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX', 'chrY', 'chrM', 'GL000008.2', 'GL000009.2', 'GL000205.2', 'GL000216.2', 'KI270302.1', 'KI270303.1', 'KI270304.1', 'KI270305.1', 'KI270310.1', 'KI270311.1', 'KI270312.1', 'KI270315.1', 'KI270316.1', 'KI270317.1', 'KI270320.1', 'KI270322.1', 'KI270329.1', 'KI270330.1', 'KI270333.1', 'KI270334.1', 'KI270335.1', 'KI270336.1', 'KI270337.1', 'KI270338.1', 'KI270340.1', 'KI270362.1', 'KI270363.1', 'KI270364.1', 'KI270366.1', 'KI270371.1', 'KI270372.1', 'KI270373.1', 'KI270374.1', 'KI270375.1', 'KI270376.1', 'KI270378.1', 'KI270379.1', 'KI270381.1', 'KI270382.1', 'KI270383.1', 'KI270384.1', 'KI270385.1', 'KI270386.1', 'KI270387.1', 'KI270388.1', 'KI270389.1', 'KI270390.1', 'KI270391.1', 'KI270392.1', 'KI270393.1', 'KI270394.1', 'KI270395.1', 'KI270396.1', 'KI270411.1', 'KI270412.1', 'KI270414.1', 'KI270417.1', 'KI270418.1', 'KI270419.1', 'KI270420.1', 'KI270422.1', 'KI270423.1', 'KI270424.1', 'KI270425.1', 'KI270429.1', 'KI270435.1', 'KI270438.1', 'KI270442.1', 'KI270448.1', 'KI270465.1', 'KI270466.1', 'KI270467.1', 'KI270468.1', 'KI270507.1', 'KI270508.1', 'KI270509.1', 'KI270510.1', 'KI270511.1', 'KI270512.1', 'KI270515.1', 'KI270516.1', 'KI270517.1', 'KI270518.1', 'KI270519.1', 'KI270521.1', 'KI270522.1', 'KI270528.1', 'KI270529.1', 'KI270530.1', 'KI270538.1', 'KI270539.1', 'KI270544.1', 'KI270548.1', 'KI270579.1', 'KI270580.1', 'KI270581.1', 'KI270582.1', 'KI270583.1', 'KI270584.1', 'KI270587.1', 'KI270588.1', 'KI270589.1', 'KI270590.1', 'KI270591.1', 'KI270593.1', 'KI270706.1', 'KI270707.1', 'KI270708.1', 'KI270709.1', 'KI270710.1', 'KI270711.1', 'KI270712.1', 'KI270713.1', 'KI270714.1', 'KI270715.1', 'KI270716.1', 'KI270717.1', 'KI270718.1', 'KI270719.1', 'KI270720.1', 'KI270721.1', 'KI270722.1', 'KI270723.1', 'KI270724.1', 'KI270725.1', 'KI270726.1', 'KI270727.1', 'KI270728.1', 'KI270729.1', 'KI270730.1', 'KI270731.1', 'KI270732.1', 'KI270733.1', 'KI270734.1', 'KI270735.1', 'KI270736.1', 'KI270737.1', 'KI270738.1', 'KI270739.1', 'KI270740.1', 'KI270741.1', 'KI270742.1', 'KI270743.1', 'KI270744.1', 'KI270745.1', 'KI270746.1', 'KI270747.1', 'KI270748.1', 'KI270749.1', 'KI270750.1', 'KI270751.1', 'KI270752.1', 'KI270753.1', 'KI270754.1', 'KI270755.1', 'KI270756.1', 'KI270757.1']
+I1031 01:48:08.336744 140271152494400 make_examples_core.py:239] Task 6/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:48:08.114357 139625950488384 make_examples_core.py:239] Task 5/8: Found 0 candidate variants
+I1031 01:48:08.114554 139625950488384 make_examples_core.py:239] Task 5/8: Created 0 examples
+I1031 01:48:08.116877 140489977718592 make_examples_core.py:239] Task 4/8: Reading VCF to skip processing some regions without variants in the --proposed_variants VCF.
+I1031 01:48:08.124956 140489977718592 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz with NativeVcfReader
+I1031 01:48:08.131844 140489977718592 make_examples_core.py:239] Task 4/8: Filtering regions took 0.015 seconds and reduced the number of regions to process from 1 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:48:08.133540 140489977718592 make_examples_core.py:239] Task 4/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:48:08.133915: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:48:08.251712 140489977718592 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.360126 139873680672576 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.375138 139873680672576 make_examples_core.py:239] Task 2/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00002-of-00008.gz
+I1031 01:48:08.375359 139873680672576 make_examples_core.py:239] Task 2/8: Overhead for preparing inputs: 0 seconds
+I1031 01:48:08.409418 139873680672576 make_examples_core.py:239] Task 2/8: Found 0 candidate variants
+I1031 01:48:08.409642 139873680672576 make_examples_core.py:239] Task 2/8: Created 0 examples
+I1031 01:48:08.345317 140271152494400 genomics_reader.py:222] Reading /output/intermediate_files/PEPPER_VARIANT_OUTPUT_VARIANT_CALLING_INDEL.vcf.gz with NativeVcfReader
+I1031 01:48:08.352152 140271152494400 make_examples_core.py:239] Task 6/8: Filtering regions took 0.015 seconds and reduced the number of regions to process from 1 to 0 regions containing variants from the supplied VCF of proposed variants.
+I1031 01:48:08.353230 140271152494400 make_examples_core.py:239] Task 6/8: Starting from v0.9.0, --use_ref_for_cram is default to true. If you are using CRAM input, note that we will decode CRAM using the reference you passed in with --ref
+2026-10-31 01:48:08.353471: I third_party/nucleus/io/sam_reader.cc:736] Setting HTS_OPT_BLOCK_SIZE to 134217728
+I1031 01:48:08.432599 140271152494400 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.385248 140489977718592 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.406604 140489977718592 make_examples_core.py:239] Task 4/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00004-of-00008.gz
+I1031 01:48:08.406832 140489977718592 make_examples_core.py:239] Task 4/8: Overhead for preparing inputs: 0 seconds
+I1031 01:48:08.430663 140489977718592 make_examples_core.py:239] Task 4/8: Found 0 candidate variants
+I1031 01:48:08.430868 140489977718592 make_examples_core.py:239] Task 4/8: Created 0 examples
+I1031 01:48:08.511906 140271152494400 genomics_reader.py:222] Reading /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam with NativeSamReader
+I1031 01:48:08.527841 140271152494400 make_examples_core.py:239] Task 6/8: Writing examples to /output/dv_intermediate_outputs/make_examples.tfrecord-00006-of-00008.gz
+I1031 01:48:08.528051 140271152494400 make_examples_core.py:239] Task 6/8: Overhead for preparing inputs: 0 seconds
+I1031 01:48:08.550602 140271152494400 make_examples_core.py:239] Task 6/8: Found 0 candidate variants
+I1031 01:48:08.550830 140271152494400 make_examples_core.py:239] Task 6/8: Created 0 examples
+
+real	0m3.985s
+user	0m21.618s
+sys	0m6.966s
+
+***** Running the command:*****
+time /opt/deepvariant/bin/call_variants --outfile "/output/dv_intermediate_outputs/call_variants_output.tfrecord.gz" --examples "/output/dv_intermediate_outputs/make_examples.tfrecord@8.gz" --checkpoint "/opt/dv_models/ont_deepvariant_vc/dv_ont_r10_q20_vc_model_indel" --openvino_model_dir "/output/dv_intermediate_outputs/"
+
+2026-10-31 01:48:09.530963: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+W1031 01:48:11.134492 139709469009728 call_variants.py:323] Unable to read any records from /output/dv_intermediate_outputs/make_examples.tfrecord@8.gz. Output will contain zero records.
+
+real	0m2.570s
+user	0m2.477s
+sys	0m1.144s
+
+***** Running the command:*****
+time /opt/deepvariant/bin/postprocess_variants --ref "/reference.fa" --infile "/output/dv_intermediate_outputs/call_variants_output.tfrecord.gz" --outfile "/output/intermediate_files/DEEPVARIANT_OUTPUT_INDEL.vcf.gz" --sample_name "barcode01" --use_multiallelic_model
+
+2026-10-31 01:48:12.119820: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+I1031 01:48:13.697128 139789979383616 postprocess_variants.py:1130] call_variants output and nonvariant TFRecords are empty. Using sample name set with --sample_name. Sample name: barcode01
+I1031 01:48:13.697671 139789979383616 postprocess_variants.py:1172] call_variants_output is empty. Writing out empty VCF.
+I1031 01:48:13.698042 139789979383616 postprocess_variants.py:1204] Writing variants to VCF.
+I1031 01:48:13.698096 139789979383616 postprocess_variants.py:774] Writing output to VCF file: /output/intermediate_files/DEEPVARIANT_OUTPUT_INDEL.vcf.gz
+I1031 01:48:13.715275 139789979383616 genomics_writer.py:175] Writing /output/intermediate_files/DEEPVARIANT_OUTPUT_INDEL.vcf.gz with NativeVcfWriter
+I1031 01:48:13.751454 139789979383616 postprocess_variants.py:1211] VCF creation took 0.0008897463480631511 minutes
+I1031 01:48:13.764214 139789979383616 genomics_reader.py:222] Reading /output/intermediate_files/DEEPVARIANT_OUTPUT_INDEL.vcf.gz with NativeVcfReader
+
+real	0m2.732s
+user	0m2.775s
+sys	0m1.270s
+
+real	0m10.962s
+user	0m28.527s
+sys	0m10.179s
+[10-31-2026 01:48:14] INFO: [7/10] RUNNING THE FOLLOWING COMMAND
+-------
+time pepper_variant merge_variants -vp /output/intermediate_files/PEPPER_VARIANT_FULL.vcf.gz -vds /output/intermediate_files/DEEPVARIANT_OUTPUT_SNP.vcf.gz -vdi /output/intermediate_files/DEEPVARIANT_OUTPUT_INDEL.vcf.gz -o /output 2>&1 | tee /output/logs/6_merge_vcf.log
+-------
+[10-31-2026 01:48:15] INFO: MERGE VARIANTS SUBCOMMAND SELECTED
+[10-31-2026 01:48:15] INFO: TOTAL VARIANTS IN DeepVariant: 12
+[10-31-2026 01:48:15] INFO: TOTAL VARIANTS FROM PEPPER: 1
+[10-31-2026 01:48:15] INFO: TOTAL VARIANTS FROM DEEPVARIANT: 12
+[10-31-2026 01:48:15] INFO: TOTAL PASS VARIANTS: 7
+['barcode01']
+['barcode01']
+
+real	0m1.177s
+user	0m0.958s
+sys	0m0.132s
+[10-31-2026 01:48:15] INFO: [8/10] RUNNING THE FOLLOWING COMMAND
+-------
+mv /output/PEPPER_MARGIN_DEEPVARIANT_OUTPUT.vcf.gz /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.vcf.gz;
+mv /output/PEPPER_MARGIN_DEEPVARIANT_OUTPUT.vcf.gz.tbi /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.vcf.gz.tbi;
+/opt/deepvariant/bin/vcf_stats_report --input_vcf /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.vcf.gz --outfile_base /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT; 
+
+-------
+2026-10-31 01:48:16.296698: I tensorflow/stream_executor/platform/default/dso_loader.cc:53] Successfully opened dynamic library libcudart.so.11.0
+I1031 01:48:17.879693 140528498022208 genomics_reader.py:222] Reading /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.vcf.gz with NativeVcfReader
+[10-31-2026 01:48:18] INFO: [9/10] RUNNING THE FOLLOWING COMMAND
+-------
+time margin phase /input.bam /reference.fa /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.vcf.gz /opt/margin_dir/params/phase/allParams.phase_vcf.ont.json -t 8 -r chr13:28003274-28100592 -o /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT 2>&1 | tee /output/logs/7_margin_phase.log; 
+bgzip /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.phased.vcf; 
+tabix -p vcf /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.phased.vcf.gz
+-------
+Running OpenMP with 8 threads.
+> Parsing model parameters from file: /opt/margin_dir/params/phase/allParams.phase_vcf.ont.json
+> Parsed 13 total VCF entries from /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.vcf.gz; kept 4 HETs, skipped 0 for region, 6 for not being PASS, 3 for being homozygous, 0 for being INDEL
+> Set up bam chunker in 1s with chunk size 100000 and overlap 10000 (for region=chr13:28003274-28100592), resulting in 1 total chunks
+> Ordering chunks by estimated depth
+> Setup complete, beginning run
+> Starting merge
+  Merging took 1s
+> Writing haplotagged BAM to /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.haplotagged.bam 
+  Separated reads with divisions: H1 26969, H2 15220, and H0 41836
+> Wrote haplotagged BAM in 16s
+> Writing phased VCF to /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.phased.vcf, phaseset info to /output/PEPPER_MARGIN_DEEPVARIANT_FINAL_OUTPUT.phaseset.bed
+  Of 13 variants: wrote 13 with 2 phased; skipped 0 for region, 10 for not being analyzed, 1 for being homozygous, 0 for disagreement with margin
+  Identified 2 phase sets with lengths avg:-3584, min:-7169, max:0, N50:0
+> Wrote phased VCF in 0s
+> Finished phasing in 1m 56s.
+
+real	1m55.768s
+user	2m59.375s
+sys	0m9.036s
+[10-31-2026 01:50:14] INFO: [10/10] RUNNING THE FOLLOWING COMMAND
+-------
+rm -rf /output/dv_intermediate_outputs;
+rm -rf /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam;
+rm -rf /output/intermediate_files/PHASED.PEPPER_MARGIN.haplotagged.bam.bai;
+
+-------
+[10-31-2026 01:50:14] INFO: TOTAL ELAPSED TIME FOR VARIANT CALLING: 4 Min 55 Sec

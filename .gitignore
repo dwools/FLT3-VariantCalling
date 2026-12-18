@@ -1,3 +1,6 @@
+# Root level from which all paths are relative:
+# /mnt/pikachu/dwools/flt3/nanopore_FLT3_20240621_Flt3_amplicon_B
+
 # Directories
 aligned_bam_hg38/
 barcode_bam_files/
@@ -14,8 +17,10 @@ barcode10/
 barcode11/
 
 # Extraneous matched control files
-matchedControl_gm24385_2023.12/all_pass*
-matchedControl_gm24385_2023.12/hg002v1.0.fasta.gz
+matchedControl_gm24385_2023.12/Archive
+matchedControl_gm24385_2023.12/FullGenome
+matchedControl_gm24385_2023.12/matchedControl_gm24385_chr13
+
 
 # Extraneous genome files
 genome/human_GRCh38_no_alt_analysis_set.trf.bed
@@ -26,6 +31,7 @@ genome/GRCh38_primary_assembly_genome.fa.fai
 variants/flt3-tkd_results/
 variants/flt3-itd_results/PreliminarySVcalling/
 variants/DW_ITDs.pptx
+variants/.~lock.DW_ITDs.pptx#
 variants/FLT3_TKD_ITD_screenshot.png
 variants/FLT3-TKD variants in barcodes 7-11.pptx
 variants/Meeting notes.docx
@@ -35,3 +41,20 @@ variants/variant_calling_scripts/FLT3-TKD_VariantCallers/
 variants/variant_calling_scripts/FLT3-ITD_IsolationScripts/
 variants/variant_calling_scripts/.vscode
 
+# Relocated files: retain the existing exclusions above for the old layout.
+/data/matchedControl_gm24385_2023.12/Archive
+/data/matchedControl_gm24385_2023.12/FullGenome
+/data/matchedControl_gm24385_2023.12/matchedControl_gm24385_chr13
+/data/preprocessing/
+/reference/preprocessing/
+/reference/genome/human_GRCh38_no_alt_analysis_set.trf.bed
+/reference/genome/GRCh38_primary_assembly_genome.fa
+/reference/genome/GRCh38_primary_assembly_genome.fa.fai
+/results/flt3-tkd_results/
+/results/flt3-itd_results/PreliminarySVcalling/
+/scripts/variant_calling/FLT3-TKD_VariantCallers/
+/scripts/variant_calling/FLT3-ITD_IsolationScripts/
+/scripts/variant_calling/.vscode
+/docs/FLT3_TKD_ITD_screenshot.png
+/docs/FLT3-TKD variants in barcodes 7-11.pptx
+/docs/Meeting notes.docx
